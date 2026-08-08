@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+redis
+alembic
+pytest
+pytest-asyncio
+anyio[asyncio]
